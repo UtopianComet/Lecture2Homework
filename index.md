@@ -1,6 +1,6 @@
 Welcome to my site
 
-links
+links:
 
 -[Go to About Page](about.md)
   
