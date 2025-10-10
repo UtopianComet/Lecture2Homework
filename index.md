@@ -2,4 +2,4 @@
 
 [Visit spinning fish](https://www.youtube.com/watch?v=YAgJ9XugGBo)
 
-![My Image](assets/images/drawing.jpg)
+![My Image](assets/images/drawing.png)
