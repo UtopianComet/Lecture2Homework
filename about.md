@@ -1,2 +1,3 @@
 Welcome to the about page!
-[return to home] (index.md)
+
+[return to home](index.md)
